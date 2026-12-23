@@ -1,0 +1,7 @@
+input.qty { width: 70px; padding: 6px; }
+.filter { display: flex; gap: 8px; flex-wrap: wrap; }
+@media print {
+    .sidebar, .topbar, .no-print { display: none; }
+    .main { margin-left: 0; }
+    .content .box { box-shadow: none; }
+}
